@@ -1,0 +1,613 @@
+﻿[
+    {
+        "id":  "bracelet_1",
+        "name":  "Bracelet Design 1",
+        "category":  "bracelet",
+        "price":  124,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet1.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bracelet_2",
+        "name":  "Bracelet Design 2",
+        "category":  "bracelet",
+        "price":  149,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet2.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bracelet_3",
+        "name":  "Bracelet Design 3",
+        "category":  "bracelet",
+        "price":  174,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet3.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bracelet_4",
+        "name":  "Bracelet Design 4",
+        "category":  "bracelet",
+        "price":  199,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet4.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bracelet_5",
+        "name":  "Bracelet Design 5",
+        "category":  "bracelet",
+        "price":  99,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet5.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bracelet_6",
+        "name":  "Bracelet Design 6",
+        "category":  "bracelet",
+        "price":  124,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet6.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bracelet_7",
+        "name":  "Bracelet Design 7",
+        "category":  "bracelet",
+        "price":  149,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet7.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bracelet_8",
+        "name":  "Bracelet Design 8",
+        "category":  "bracelet",
+        "price":  174,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet8.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bracelet_9",
+        "name":  "Bracelet Design 9",
+        "category":  "bracelet",
+        "price":  199,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet9.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bracelet_10",
+        "name":  "Bracelet Design 10",
+        "category":  "bracelet",
+        "price":  99,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet10.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bracelet_11",
+        "name":  "Bracelet Design 11",
+        "category":  "bracelet",
+        "price":  124,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet11.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bracelet_12",
+        "name":  "Bracelet Design 12",
+        "category":  "bracelet",
+        "price":  149,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet12.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bracelet_13",
+        "name":  "Bracelet Design 13",
+        "category":  "bracelet",
+        "price":  174,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet13.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bracelet_14",
+        "name":  "Bracelet Design 14",
+        "category":  "bracelet",
+        "price":  199,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet14.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bracelet_15",
+        "name":  "Bracelet Design 15",
+        "category":  "bracelet",
+        "price":  99,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet15.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bracelet_16",
+        "name":  "Bracelet Design 16",
+        "category":  "bracelet",
+        "price":  124,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet16.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bracelet_17",
+        "name":  "Bracelet Design 17",
+        "category":  "bracelet",
+        "price":  149,
+        "description":  "Handmade bracelet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/bracelet/bracelet17.jpg",
+        "stock":  5,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "keychain_1",
+        "name":  "Keychain Design 1",
+        "category":  "keychain",
+        "price":  80,
+        "description":  "Handmade keychain from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/keychain/keychain1.jpg",
+        "stock":  8,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "keychain_2",
+        "name":  "Keychain Design 2",
+        "category":  "keychain",
+        "price":  95,
+        "description":  "Handmade keychain from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/keychain/keychain2.jpg",
+        "stock":  8,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "keychain_3",
+        "name":  "Keychain Design 3",
+        "category":  "keychain",
+        "price":  110,
+        "description":  "Handmade keychain from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/keychain/keychain3.jpg",
+        "stock":  8,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "keychain_4",
+        "name":  "Keychain Design 4",
+        "category":  "keychain",
+        "price":  65,
+        "description":  "Handmade keychain from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/keychain/keychain4.jpg",
+        "stock":  8,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "keychain_5",
+        "name":  "Keychain Design 5",
+        "category":  "keychain",
+        "price":  80,
+        "description":  "Handmade keychain from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/keychain/keychain5.jpg",
+        "stock":  8,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "keychain_6",
+        "name":  "Keychain Design 6",
+        "category":  "keychain",
+        "price":  95,
+        "description":  "Handmade keychain from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/keychain/keychain6.jpg",
+        "stock":  8,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "keychain_7",
+        "name":  "Keychain Design 7",
+        "category":  "keychain",
+        "price":  110,
+        "description":  "Handmade keychain from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/keychain/keychain7.jpg",
+        "stock":  8,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "keychain_8",
+        "name":  "Keychain Design 8",
+        "category":  "keychain",
+        "price":  65,
+        "description":  "Handmade keychain from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/keychain/keychain8.jpg",
+        "stock":  8,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "keychain_9",
+        "name":  "Keychain Design 9",
+        "category":  "keychain",
+        "price":  80,
+        "description":  "Handmade keychain from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/keychain/keychain9.jpg",
+        "stock":  8,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "keychain_10",
+        "name":  "Keychain Design 10",
+        "category":  "keychain",
+        "price":  95,
+        "description":  "Handmade keychain from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/keychain/keychain10.jpg",
+        "stock":  8,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "keychain_11",
+        "name":  "Keychain Design 11",
+        "category":  "keychain",
+        "price":  110,
+        "description":  "Handmade keychain from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/keychain/keychain11.jpg",
+        "stock":  8,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "keychain_12",
+        "name":  "Keychain Design 12",
+        "category":  "keychain",
+        "price":  65,
+        "description":  "Handmade keychain from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/keychain/keychain12.jpg",
+        "stock":  8,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "keychain_13",
+        "name":  "Keychain Design 13",
+        "category":  "keychain",
+        "price":  80,
+        "description":  "Handmade keychain from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/keychain/keychain13.jpg",
+        "stock":  8,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "keychain_14",
+        "name":  "Keychain Design 14",
+        "category":  "keychain",
+        "price":  95,
+        "description":  "Handmade keychain from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/keychain/keychain14.jpg",
+        "stock":  8,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "keychain_15",
+        "name":  "Keychain Design 15",
+        "category":  "keychain",
+        "price":  110,
+        "description":  "Handmade keychain from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/keychain/keychain15.jpg",
+        "stock":  8,
+        "lowStockThreshold":  3,
+        "tags":  [
+
+                 ]
+    },
+    {
+        "id":  "bouquet_1",
+        "name":  "Bouquet Design 1",
+        "category":  "bouquet",
+        "price":  319,
+        "description":  "Handmade paper or bloom bouquet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/flowers/bouquet1.jpg",
+        "stock":  4,
+        "lowStockThreshold":  2,
+        "tags":  [
+                     "bouquet"
+                 ]
+    },
+    {
+        "id":  "bouquet_2",
+        "name":  "Bouquet Design 2",
+        "category":  "bouquet",
+        "price":  359,
+        "description":  "Handmade paper or bloom bouquet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/flowers/bouquet2.jpg",
+        "stock":  4,
+        "lowStockThreshold":  2,
+        "tags":  [
+                     "bouquet"
+                 ]
+    },
+    {
+        "id":  "bouquet_3",
+        "name":  "Bouquet Design 3",
+        "category":  "bouquet",
+        "price":  399,
+        "description":  "Handmade paper or bloom bouquet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/flowers/bouquet3.jpg",
+        "stock":  4,
+        "lowStockThreshold":  2,
+        "tags":  [
+                     "bouquet"
+                 ]
+    },
+    {
+        "id":  "bouquet_4",
+        "name":  "Bouquet Design 4",
+        "category":  "bouquet",
+        "price":  279,
+        "description":  "Handmade paper or bloom bouquet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/flowers/bouquet4.jpg",
+        "stock":  4,
+        "lowStockThreshold":  2,
+        "tags":  [
+                     "bouquet"
+                 ]
+    },
+    {
+        "id":  "bouquet_5",
+        "name":  "Bouquet Design 5",
+        "category":  "bouquet",
+        "price":  319,
+        "description":  "Handmade paper or bloom bouquet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/flowers/bouquet5.jpg",
+        "stock":  4,
+        "lowStockThreshold":  2,
+        "tags":  [
+                     "bouquet"
+                 ]
+    },
+    {
+        "id":  "bouquet_6",
+        "name":  "Bouquet Design 6",
+        "category":  "bouquet",
+        "price":  359,
+        "description":  "Handmade paper or bloom bouquet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/flowers/bouquet6.jpg",
+        "stock":  4,
+        "lowStockThreshold":  2,
+        "tags":  [
+                     "bouquet"
+                 ]
+    },
+    {
+        "id":  "bouquet_7",
+        "name":  "Bouquet Design 7",
+        "category":  "bouquet",
+        "price":  399,
+        "description":  "Handmade paper or bloom bouquet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/flowers/bouquet7.jpg",
+        "stock":  4,
+        "lowStockThreshold":  2,
+        "tags":  [
+                     "bouquet"
+                 ]
+    },
+    {
+        "id":  "bouquet_8",
+        "name":  "Bouquet Design 8",
+        "category":  "bouquet",
+        "price":  279,
+        "description":  "Handmade paper or bloom bouquet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/flowers/bouquet8.jpg",
+        "stock":  4,
+        "lowStockThreshold":  2,
+        "tags":  [
+                     "bouquet"
+                 ]
+    },
+    {
+        "id":  "bouquet_9",
+        "name":  "Bouquet Design 9",
+        "category":  "bouquet",
+        "price":  319,
+        "description":  "Handmade paper or bloom bouquet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/flowers/bouquet9.jpg",
+        "stock":  4,
+        "lowStockThreshold":  2,
+        "tags":  [
+                     "bouquet"
+                 ]
+    },
+    {
+        "id":  "bouquet_10",
+        "name":  "Bouquet Design 10",
+        "category":  "bouquet",
+        "price":  359,
+        "description":  "Handmade paper or bloom bouquet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/flowers/bouquet10.jpg",
+        "stock":  4,
+        "lowStockThreshold":  2,
+        "tags":  [
+                     "bouquet"
+                 ]
+    },
+    {
+        "id":  "bouquet_11",
+        "name":  "Bouquet Design 11",
+        "category":  "bouquet",
+        "price":  399,
+        "description":  "Handmade paper or bloom bouquet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/flowers/bouquet11.jpg",
+        "stock":  4,
+        "lowStockThreshold":  2,
+        "tags":  [
+                     "bouquet"
+                 ]
+    },
+    {
+        "id":  "bouquet_12",
+        "name":  "Bouquet Design 12",
+        "category":  "bouquet",
+        "price":  279,
+        "description":  "Handmade paper or bloom bouquet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/flowers/bouquet12.jpg",
+        "stock":  4,
+        "lowStockThreshold":  2,
+        "tags":  [
+                     "bouquet"
+                 ]
+    },
+    {
+        "id":  "bouquet_13",
+        "name":  "Bouquet Design 13",
+        "category":  "bouquet",
+        "price":  319,
+        "description":  "Handmade paper or bloom bouquet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/flowers/bouquet13.jpg",
+        "stock":  4,
+        "lowStockThreshold":  2,
+        "tags":  [
+                     "bouquet"
+                 ]
+    },
+    {
+        "id":  "bouquet_14",
+        "name":  "Bouquet Design 14",
+        "category":  "bouquet",
+        "price":  359,
+        "description":  "Handmade paper or bloom bouquet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/flowers/bouquet14.jpg",
+        "stock":  4,
+        "lowStockThreshold":  2,
+        "tags":  [
+                     "bouquet"
+                 ]
+    },
+    {
+        "id":  "bouquet_15",
+        "name":  "Bouquet Design 15",
+        "category":  "bouquet",
+        "price":  399,
+        "description":  "Handmade paper or bloom bouquet from Drea\u0027s Adornments.",
+        "imageUrl":  "assets/images/products/flowers/bouquet15.jpg",
+        "stock":  4,
+        "lowStockThreshold":  2,
+        "tags":  [
+                     "bouquet"
+                 ]
+    }
+]
